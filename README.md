@@ -63,7 +63,7 @@ Gameplay systems and Luau scripting
 
 <div align="center">
 
-<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LexouTasne&layout=donut&langs_count=6&hide=CSS,HTML,Kotlin,PowerShell&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&size_weight=0.5&count_weight=0.5" alt="Language distribution across public repositories" />
+<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LexouTasne&layout=donut&langs_count=6&hide=CSS,HTML,Kotlin,PowerShell,Shell,Batchfile&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&size_weight=0.5&count_weight=0.5" alt="Language distribution across public repositories" />
 
 <sub>Distribution by code size · Public repositories</sub>
 
