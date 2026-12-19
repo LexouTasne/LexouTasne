@@ -59,15 +59,13 @@ Gameplay systems and Luau scripting
 </tr>
 </table>
 
-## GitHub activity
+## Languages
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LexouTasne&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph" />
+<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LexouTasne&layout=donut&langs_count=8&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&size_weight=0.5&count_weight=0.5" alt="Language distribution across public repositories" />
 
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=LexouTasne&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=c9d1d9&hide=contribs&rank_icon=none" alt="GitHub stats" />
+<sub>Distribution by code size · Public repositories</sub>
 
 </div>
 
