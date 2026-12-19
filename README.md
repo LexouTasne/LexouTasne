@@ -2,63 +2,79 @@
 
 # LEX
 
-**DEVELOPER & BUILDER**
+### Developer · AI · Roblox
 
-*I turn ideas into things that work.*
+Building ideas into useful software.
 
 <br/>
 
-<img src="https://img.shields.io/badge/AI%20%26%20AUTOMATION-101014?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SOFTWARE-101014?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ROBLOX%20DEVELOPMENT-101014?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LUA-2C2D72?style=flat-square&logo=lua&logoColor=white" />
+<img src="https://img.shields.io/badge/LUAU-252525?style=flat-square&logo=roblox&logoColor=white" />
+<img src="https://img.shields.io/badge/PYTHON-252525?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2B%2B-252525?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/ROBLOX-252525?style=flat-square&logo=roblox&logoColor=white" />
+<img src="https://img.shields.io/badge/LINUX-252525?style=flat-square&logo=linux&logoColor=white" />
 
 </div>
-
-<br/>
-
-## ABOUT ME
-
-I enjoy building software from the ground up — experimenting with ideas, solving problems and creating tools that are actually useful.
-
-My interests include **AI systems, automation, desktop software and Roblox development**, especially scripting with Lua and Luau.
-
-<br/>
-
-## MY TOOLKIT
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=python,cpp,lua,roblox,linux,git&theme=dark)](https://skillicons.dev)
-
-</div>
-
-<div align="center">
-<sub>Python · C++ · Lua / Luau · Roblox Studio · Linux · Git</sub>
-</div>
-
-<br/>
-
-## GITHUB OVERVIEW
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LexouTasne&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9da7b3&icon_color=8b949e&ring_color=8b949e&include_all_commits=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=LexouTasne&hide_border=true&background=0d1117&ring=8b949e&fire=e6edf3&currStreakLabel=9da7b3&sideLabels=9da7b3&currStreakNum=e6edf3&sideNums=e6edf3&dates=6e7681" alt="Contribution streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=LexouTasne&bg_color=0d1117&color=9da7b3&line=8b949e&point=e6edf3&area=true&area_color=30363d&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity graph" />
-</div>
-
-<br/>
-
-<div align="center">
 
 ---
 
-**BUILD · LEARN · IMPROVE**
+## About
 
-<sub>Thanks for stopping by.</sub>
+I like building things, understanding how they work, and making them better.
+
+My interests include **AI, automation, software development and Roblox scripting** — especially **Lua / Luau**.
+
+## What I enjoy
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+**01**
+
+### AI
+
+Assistants and intelligent tools
+
+</td>
+<td width="33%" align="center">
+
+**02**
+
+### Development
+
+Software and useful interfaces
+
+</td>
+<td width="33%" align="center">
+
+**03**
+
+### Roblox
+
+Gameplay systems and Luau scripting
+
+</td>
+</tr>
+</table>
+
+## GitHub activity
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=LexouTasne&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=LexouTasne&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=c9d1d9&hide=contribs&rank_icon=none" alt="GitHub stats" />
+
+</div>
+
+---
+
+<div align="center">
+
+*Create. Experiment. Improve.*
 
 </div>
