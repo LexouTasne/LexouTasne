@@ -63,7 +63,7 @@ Gameplay systems and Luau scripting
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=LexouTasne&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph" />
+<img width="90%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LexouTasne&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph" />
 
 <br/><br/>
 
